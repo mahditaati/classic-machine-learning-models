@@ -52,3 +52,7 @@ Run the cells in order. The whole notebook runs in a few seconds.
 - `classic_ml.ipynb`: all four parts and the answers to the questions
 - `Data/`: the four CSV datasets
 - `images/`: plots used in this README
+
+## License
+
+MIT, see `LICENSE`. It covers the code only, not the datasets in `Data/`.
